@@ -1,0 +1,22 @@
+{
+  "_comment": "Copy this to config.json. Never commit config.json to git.",
+  "stripe": {
+    "secretKey": "sk_live_YOUR_STRIPE_SECRET_KEY"
+  },
+  "paths": {
+    "stateFile": "/path/to/your/openclaw/workspace/memory/heartbeat-state.json",
+    "todoFile": "/path/to/your/openclaw/workspace/TODO.md"
+  },
+  "report": {
+    "recipientName": "Your Name",
+    "agentName": "Rosalinda",
+    "timezone": "America/New_York",
+    "projectName": "YourProject",
+    "projectStateKey": "yourproject"
+  },
+  "delivery": {
+    "method": "console",
+    "_methods": ["console", "whatsapp", "email"],
+    "whatsappTarget": "YourName"
+  }
+}
